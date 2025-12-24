@@ -1,0 +1,92 @@
+.study-editor {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.form-group-content {
+    flex: 1;
+}
+
+.form-label {
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    color: var(--color-text-primary);
+}
+
+.required {
+    color: var(--color-error);
+}
+
+.form-error {
+    font-size: var(--font-size-xs);
+    color: var(--color-error);
+}
+
+.input-error {
+    border-color: var(--color-error) !important;
+}
+
+.input-error:focus {
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15) !important;
+}
+
+/* MD Editor customization */
+.w-md-editor {
+    background: var(--color-bg-tertiary) !important;
+    border: 1px solid var(--color-border) !important;
+    border-radius: var(--radius-md) !important;
+}
+
+.w-md-editor-toolbar {
+    background: var(--color-bg-secondary) !important;
+    border-bottom: 1px solid var(--color-border) !important;
+}
+
+.w-md-editor-toolbar li button {
+    color: var(--color-text-secondary) !important;
+}
+
+.w-md-editor-toolbar li button:hover {
+    color: var(--color-text-primary) !important;
+    background: var(--color-surface-hover) !important;
+}
+
+.w-md-editor-content {
+    background: var(--color-bg-tertiary) !important;
+}
+
+.w-md-editor-text-pre>code,
+.w-md-editor-text-input {
+    font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace !important;
+    font-size: 14px !important;
+    color: var(--color-text-primary) !important;
+}
+
+.w-md-editor-preview {
+    background: var(--color-bg-secondary) !important;
+    border-left: 1px solid var(--color-border) !important;
+}
+
+.wmde-markdown {
+    background: transparent !important;
+    color: var(--color-text-primary) !important;
+}
+
+.md-editor-error {
+    border-color: var(--color-error) !important;
+}
+
+.study-editor-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--space-md);
+    padding-top: var(--space-lg);
+    border-top: 1px solid var(--color-border);
+}

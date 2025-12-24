@@ -1,0 +1,26 @@
+.create-study {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.create-study-header {
+    margin-bottom: var(--space-xl);
+}
+
+.create-study-header h1 {
+    font-size: var(--font-size-2xl);
+    margin-bottom: var(--space-sm);
+}
+
+.create-study-error {
+    margin-bottom: var(--space-lg);
+    padding: var(--space-md);
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    border-radius: var(--radius-md);
+    color: var(--color-error);
+}
+
+.create-study-form {
+    padding: var(--space-xl);
+}

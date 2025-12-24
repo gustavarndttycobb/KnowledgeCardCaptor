@@ -1,0 +1,21 @@
+.confirm-dialog {
+    min-width: 320px;
+    max-width: 400px;
+}
+
+.confirm-dialog-title {
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--space-md);
+}
+
+.confirm-dialog-message {
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-xl);
+    line-height: 1.6;
+}
+
+.confirm-dialog-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--space-md);
+}
